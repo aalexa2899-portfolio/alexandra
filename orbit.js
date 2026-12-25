@@ -65,8 +65,12 @@ function exhibition(c){
  $('[data-action=next]').onclick=()=>move(target+1);
  $('.cta').onclick=()=>{
   move(target,false);
-  history.replaceState({selection:chosen[c.id]},'');
-  history.pushState({bulletin:true},'','#/work/'+c.id+'/'+selected(c).id);route();
+  const p=selected(c);
+  openPublication(c,p);
+  try {
+   history.replaceState({selection:chosen[c.id]},'',location.href);
+   history.pushState({bulletin:true},'','#/work/'+c.id+'/'+p.id);
+  } catch(error) { console.warn('Case study URL could not be updated',error); }
  };
  orbit.addEventListener('pointerdown',e=>{
   if(!e.isPrimary||e.button!==0)return;
