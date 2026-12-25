@@ -1,0 +1,11 @@
+Brand logos from Simple Icons (CC0; trademarks remain property of their respective owners).
+figma: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/figma.svg
+canva: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/canva.svg
+photoshop: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/adobephotoshop.svg
+illustrator: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/adobeillustrator.svg
+claude: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/claude.svg
+meta: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/meta.svg
+analytics: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/googleanalytics.svg
+arduino: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/arduino.svg
+openscad: https://raw.githubusercontent.com/simple-icons/simple-icons/13.0.0/icons/openscad.svg
+microsoft: https://raw.githubusercontent.com/simple-icons/simple-icons/12.0.0/icons/microsoft.svg

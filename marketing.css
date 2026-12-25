@@ -1,0 +1,57 @@
+/* Marketing shares the orbit and the arrival transition with the design experiments. */
+.marketing .experience{width:40%;top:50%}
+.marketing .cue{top:98%;font-style:italic;font-size:clamp(.685rem,calc(var(--d)*.023),1.42rem);pointer-events:none}
+.marketing .actuator{touch-action:manipulation;transition:transform .4s var(--ease)}
+.marketing .miniature:before{left:14%;right:14%;bottom:7%;height:6%;background:#452d263f}
+.marketing .promo-0:before,.marketing .promo-2:before{bottom:4%}
+.marketing .promo-1:before{bottom:12%}
+.marketing .promo-4:before{bottom:8%;left:34%;right:34%}
+.marketing .promo-5:before{bottom:11%}
+.campaign-art{width:100%;height:100%;overflow:visible;stroke:none;pointer-events:none}
+.campaign-art *{transform-box:view-box}
+.campaign-art .fold,.campaign-art .appear,.campaign-art .sheet{transition:transform .66s var(--ease),opacity .45s}
+.campaign-art .appear{opacity:0}
+.engaged .appear{opacity:1}
+.campaign-art .sheet{opacity:0;transform:translateY(230px) rotate(-8deg);transform-origin:254px 320px}
+.sheet.current{opacity:1;transform:translateY(0)}
+.campaign-art .stock{filter:drop-shadow(0px 6px 9px #32271e38)}
+.promo-0 .right-fold{transform-origin:194px 333px}
+.promo-0 .left-fold{transform-origin:103px 245px}
+.promo-0.engaged .right-fold{transform:matrix(1.06,.062,.25,1.25,0,0)}
+.promo-0.engaged .left-fold{transform:matrix(1.19,-.15,-.19,1.15,0,0)}
+.promo-1 .sheet{transform-origin:200px 300px;transform:translateY(24px) rotate(-6deg);transition-duration:.46s,.25s}
+.promo-1 .sheet.current{transform:translateY(0) rotate(0)}
+.promo-2 .door{transform-origin:89px 355px}
+.promo-2.engaged .door{transform:skewY(-21deg) scaleX(.18)}
+.promo-2 .shop-light{mix-blend-mode:screen}
+.promo-3 .shot{opacity:0;transform:translateY(12px);transition:opacity .24s .1s,transform .48s var(--ease) .1s}
+.promo-3 .shot.current{opacity:1;transform:translateY(0)}
+.promo-3 .slate{transform-origin:392px 374px}
+.promo-3.engaged .slate{transform:translate(22px,28px) rotate(-4deg)}
+.promo-3 .phone{transform-origin:170px 245px}
+.promo-3.engaged .phone{transform:translate(-24px,-3px) rotate(6deg)}
+.promo-3 .arm{transform-origin:310px 249px}
+.promo-3 .clap .arm{animation:clapper .59s var(--ease)}
+@keyframes clapper{0%{transform:rotate(-4deg)}34%,46%{transform:rotate(20deg)}100%{transform:rotate(0)}}
+.promo-5 .curtain{transform-origin:289px 235px}
+.promo-5.engaged .curtain{transform:scaleX(.19)}
+.promo-5 .print{transform:translate(-56px,18px) rotate(-6deg);transform-origin:370px 374px;opacity:0;transition:transform .45s var(--ease),opacity .24s}
+.promo-5.engaged .print{transform:translate(0,0) rotate(10deg);opacity:1;transition-delay:.82s}
+.promo-5 .exposure{opacity:0}
+.promo-5.engaged .exposure{animation:exposure .59s ease-out .64s}
+@keyframes exposure{0%,100%{opacity:0}21%{opacity:.95}}
+@media (hover:hover) and (pointer:fine){
+ .marketing .actuator:hover{transform:translateY(-1.6%)}
+}
+@media(max-width:600px),(max-height:510px){
+ .marketing .experience{width:38%;top:50.1%}
+ .marketing .cue{top:97%}
+}
+@media(prefers-reduced-motion:reduce){
+ .promo-5.engaged .exposure,.promo-3 .clap .arm{animation:none}
+ .promo-5.engaged .print,.promo-3 .shot{transition-delay:0s}
+}
+/* Keep the keyboard ring inside the space reserved for the object, clear of its caption. */
+.marketing .actuator:focus-visible{outline:0}
+.marketing .actuator:focus-visible::after{content:"";position:absolute;inset:-1% -1% 5%;border:2px solid #1855a1;border-radius:32%;pointer-events:none}
+@media(forced-colors:active){.marketing .actuator:focus-visible::after{border-color:Highlight}}

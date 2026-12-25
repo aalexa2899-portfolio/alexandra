@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1585 992" preserveAspectRatio="none">
+<defs>
+  <filter id="silk" x="-60%" y="-70%" width="220%" height="240%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="33"/></filter>
+  <filter id="soft" x="-60%" y="-70%" width="220%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="fine" x="-60%" y="-70%" width="220%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <linearGradient id="shade" x2=".84" y2="1"><stop stop-color="#efedef"/><stop offset=".42" stop-color="#f9f7f9"/><stop offset=".8" stop-color="#f5f3f6"/><stop offset="1" stop-color="#efecef"/></linearGradient>
+  <linearGradient id="glint"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white"/><stop offset=".92" stop-color="white" stop-opacity=".3"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <path id="gleam" d="M-82 337 C315 199 446 123 507 -140 M-123 1030 Q532 842 918 390 M876 1082 C1451 920 1483 918 1686 520 M1116 700 Q1518 420 1730 100"/>
+</defs>
+<path fill="url(#shade)" d="M0 0h1585v992H0z"/>
+<g fill="none">
+  <g filter="url(#silk)">
+    <use href="#gleam" stroke="#d6d1d6" stroke-width="79" opacity=".31" transform="translate(0,-56)"/>
+    <use href="#gleam" stroke="white" opacity=".86" stroke-width="87"/>
+  </g>
+  <g filter="url(#soft)" stroke="url(#glint)">
+    <path d="M-40 415Q400 140 500 -50M795 1090C1480 853 1480 1025 1700 355" stroke-width="16"/>
+    <path d="M40 969C425 851 538 755 727 501 M1114 810Q1447 562 1692 232" opacity=".8" stroke-width="33"/>
+  </g>
+  <g filter="url(#fine)" stroke="url(#glint)" opacity=".96">
+    <path d="M-30 265C320 201 452 128 540 -97 M1030 1050C1508 811 1384 1040 1700 406" stroke-width="7"/>
+    <path d="M-122 504C350 137 427 133 491 -119 M905 1089Q1419 905 1659 603 M4 951Q494 837 648 606" stroke-width="6"/>
+  </g>
+</g></svg>
